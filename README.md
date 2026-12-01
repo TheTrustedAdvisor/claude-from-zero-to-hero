@@ -16,6 +16,7 @@ Each part has one folder. Open its `README.md`, do the task in your own Claude a
 | 3 Can you trust Claude's answer? Web search, sources and mistakes | [03-sources](03-sources) | Free |
 | 4 Claude Projects and memory: stop explaining it every Monday | [04-project](04-project) | Free |
 | 5 Claude artifacts: turn a chat into a document, chart or small tool | [05-artifact](05-artifact) | Free (Data dashboard and sharing: Pro) |
+| 6 Claude connectors: let it read your mail and calendar safely | [06-connectors](06-connectors) | Free (no connector needed) |
 
 More parts follow as the videos come out.
 
