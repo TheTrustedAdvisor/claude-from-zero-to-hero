@@ -18,8 +18,9 @@ Each part has one folder. Open its `README.md`, do the task in your own Claude a
 | 5 Claude artifacts: turn a chat into a document, chart or small tool | [05-artifact](05-artifact) | Free (Data dashboard and sharing: Pro) |
 | 6 Claude connectors: let it read your mail and calendar safely | [06-connectors](06-connectors) | Free (no connector needed) |
 | 7 Claude Cowork: hand over a multi-step task and stay in control | [07-cowork](07-cowork) | Pro or higher |
+| 8 From Claude chat to Claude Code: your first task in the terminal | [08-first-code-task](08-first-code-task) | Pro or higher |
 
-More parts follow as the videos come out.
+Next: [Claude Code for Fabric Engineers](https://github.com/TheTrustedAdvisor/claude-code-for-fabric-engineers), starting with Part 0 (setup).
 
 ## Training for your team
 
