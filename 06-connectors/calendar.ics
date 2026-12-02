@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TTA-201//06-connectors//EN
+BEGIN:VEVENT
+UID:e7-20261204@06-connectors.example
+DTSTAMP:20261204T080000
+DTSTART;TZID=Europe/Zurich:20261203T130000
+DTEND;TZID=Europe/Zurich:20261203T140000
+SUMMARY:Juniper sprint planning
+LOCATION:Room Alder
+DESCRIPTION:Sprint planning for Project Juniper.\nWith: Priya Nair, Marco Steiner.
+END:VEVENT
+BEGIN:VEVENT
+UID:e1-20261204@06-connectors.example
+DTSTAMP:20261204T080000
+DTSTART;TZID=Europe/Zurich:20261207T100000
+DTEND;TZID=Europe/Zurich:20261207T103000
+SUMMARY:Juniper weekly check-in
+LOCATION:Teams
+DESCRIPTION:Weekly check-in for Project Juniper.\nWith: Priya Nair, Marco Steiner, Elena Rossi.\nAgenda: status of the dashboard, open access request, budget conditions.
+END:VEVENT
+BEGIN:VEVENT
+UID:e2-20261204@06-connectors.example
+DTSTAMP:20261204T080000
+DTSTART;TZID=Europe/Zurich:20261208T110000
+DTEND;TZID=Europe/Zurich:20261208T113000
+SUMMARY:1:1 with Chris
+LOCATION:Room Birch
+DESCRIPTION:Monthly 1:1 with Chris Walker (head of operations).
+END:VEVENT
+BEGIN:VEVENT
+UID:e3-20261204@06-connectors.example
+DTSTAMP:20261204T080000
+DTSTART;TZID=Europe/Zurich:20261209T140000
+DTEND;TZID=Europe/Zurich:20261209T150000
+SUMMARY:Juniper: dashboard review with Finance
+LOCATION:Room Alder
+DESCRIPTION:Review of the first Juniper dashboard with Finance.\nWith: Elena Rossi, Priya Nair.\nPriya brings the reconciled Q3 numbers.
+END:VEVENT
+BEGIN:VEVENT
+UID:e4-20261204@06-connectors.example
+DTSTAMP:20261204T080000
+DTSTART;TZID=Europe/Zurich:20261210T090000
+DTEND;TZID=Europe/Zurich:20261210T094500
+SUMMARY:Juniper go-live readiness
+LOCATION:Teams
+DESCRIPTION:Go-live readiness check for Project Juniper.\nWith: Marco Steiner, Priya Nair, Sam Taylor (Brightline Data Services).\nDecision needed: who in Finance gets access at go-live.
+END:VEVENT
+BEGIN:VEVENT
+UID:e5-20261204@06-connectors.example
+DTSTAMP:20261204T080000
+DTSTART;TZID=Europe/Zurich:20261211T160000
+DTEND;TZID=Europe/Zurich:20261211T180000
+SUMMARY:Year-end apéro
+LOCATION:Cafeteria
+DESCRIPTION:Year-end apéro for everyone at Fernhill.
+END:VEVENT
+BEGIN:VEVENT
+UID:e6-20261204@06-connectors.example
+DTSTAMP:20261204T080000
+DTSTART;TZID=Europe/Zurich:20261214T100000
+DTEND;TZID=Europe/Zurich:20261214T103000
+SUMMARY:Juniper weekly check-in
+LOCATION:Teams
+DESCRIPTION:Weekly check-in for Project Juniper.\nWith: Priya Nair, Marco Steiner, Elena Rossi.
+END:VEVENT
+END:VCALENDAR
